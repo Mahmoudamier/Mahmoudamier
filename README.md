@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" width="100%" alt="غلاف البروفايل" /></p>
+
 <div align="center">
   <h1>محمود أمير</h1>
   <p><strong>Mahmoud Amier</strong> — من مصر، ببني أدوات بواجهة عربية بالفايب كود</p>
