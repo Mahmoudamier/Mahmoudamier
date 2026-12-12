@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="assets/rasd-logo.png" width="110" alt="رَصْد" />
   <h1>محمود أمير</h1>
-  <p><strong>Mahmoud Amier</strong> — UI/UX Designer من مصر، ببني أدوات عربية للناس</p>
+  <p><strong>Mahmoud Amier</strong> — من مصر، ببني أدوات بواجهة عربية بالفايب كود</p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&color=35A8E8&center=true&vCenter=true&width=560&height=28&lines=UI%2FUX+Designer;Vibe+Coding+my+own+solutions;Tools+I+actually+need%2C+shared+with+everyone" alt="typing" />
 </div>
 
