@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" width="100%" alt="غلاف البروفايل" /></p>
+<p align="center"><img src="assets/banner.gif" width="100%" alt="غلاف البروفايل" /></p>
 
 <div align="center">
   <h1>محمود أمير</h1>
