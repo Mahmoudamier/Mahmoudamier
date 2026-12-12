@@ -28,6 +28,15 @@
 - **أدوات فيسبوك للمتصفح** — [منظف التعليقات](https://github.com/Mahmoudamier/fb-comment-cleaner) و[حذف المنشورات القديمة](https://github.com/Mahmoudamier/fb-bulk-delete): تعمل محليًا على جهازك من غير إرسال أي بيانات.
 - وباقي مشاريعي العامة في [صفحة الريبوّات](https://github.com/Mahmoudamier?tab=repositories).
 
+## ثعبان المساهمات
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mahmoudamier/Mahmoudamier/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Mahmoudamier/Mahmoudamier/output/github-contribution-grid-snake.svg" alt="ثعبان مساهمات GitHub" />
+  </picture>
+</p>
+
 ## تواصل معي
 
 - Telegram: [@mahmoudamier](https://t.me/mahmoudamier) — أسرع وسيلة للتواصل معي
