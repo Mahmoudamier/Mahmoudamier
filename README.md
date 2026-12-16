@@ -10,14 +10,15 @@
 
 - خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكن مهتم جدًا بالـ **Vibe Coding**: ببني حلول لأي مشكلة بتقابلني في شغلي أو حياتي اليومية.
 - بحب أشارك الأدوات اللي بعملها مع الناس عشان يستفيدوا منها وتوفّر عليهم وقت ومجهود.
-- أغلب مشاريعي أدوات عربية بسيطة لصنّاع المحتوى والناس اللي شغلها اليومي على الإنترنت والسوشيال ميديا — بواجهات عربية مريحة (RTL) فعلًا مش مجرد ترجمة.
+- أغلب مشاريعي أدوات عربية بسيطة للويندوز والأندرويد: من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية والعبادة — بواجهات عربية مريحة (RTL) فعلًا مش مجرد ترجمة.
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,js,html,css,git,github,vscode,windows,android&perline=10" alt="تقنياتي" />
+  <img src="https://skillicons.dev/icons?i=python,kotlin,cs,js,html,css,git,github,vscode,windows,android&perline=10" alt="تقنياتي" />
 </div>
 
 ## مشاريعي
 
+- **[رَنّة](https://github.com/Mahmoudamier/Ranna-Automatic-Calling)** — تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا: مجموعتا رنين قصير (3–4 رنّات) ورنين كامل، تحكم في مكبر الصوت، ودعم العربية والإنجليزية. • [تنزيل مباشر (APK)](https://github.com/Mahmoudamier/Ranna-Automatic-Calling/releases/latest/download/Ranna-v1.1.0-release.apk)
 - **[مِحراب](https://github.com/Mahmoudamier/mihrab)** — تطبيق ويندوز عربي لمواقيت الصلاة والتقويم الهجري والأذكار والمسبحة، يعمل دون اتصال بالإنترنت. • [تنزيل مباشر للويندوز](https://github.com/Mahmoudamier/mihrab/releases/latest/download/MIHRAB-Setup.exe)
 - **[رَصْد](https://github.com/Mahmoudamier/rasd)** — متابعة قنوات يوتيوب على سطح المكتب بواجهة عربية: صور قنوات حقيقية، بحث وفلترة، وضع ليلي، وتحديث صامت في الخلفية من غير ما النافذة تطلع فوق شغلك. • [تنزيل مباشر للويندوز](https://github.com/Mahmoudamier/rasd/releases/latest/download/Rasd.exe)
 - **[LinkToClip](https://github.com/Mahmoudamier/LinkToClip)** — تنزيل الوسائط من يوتيوب وفيسبوك وإنستغرام وتيك توك وX (أندرويد + ويندوز + ماك + لينكس).
