@@ -18,6 +18,7 @@
 
 ## مشاريعي
 
+- **[مِحراب](https://github.com/Mahmoudamier/mihrab)** — تطبيق ويندوز عربي لمواقيت الصلاة والتقويم الهجري والأذكار والمسبحة، يعمل دون اتصال بالإنترنت. • [تنزيل مباشر للويندوز](https://github.com/Mahmoudamier/mihrab/releases/latest/download/MIHRAB-Setup.exe)
 - **[رَصْد](https://github.com/Mahmoudamier/rasd)** — متابعة قنوات يوتيوب على سطح المكتب بواجهة عربية: صور قنوات حقيقية، بحث وفلترة، وضع ليلي، وتحديث صامت في الخلفية من غير ما النافذة تطلع فوق شغلك. • [تنزيل مباشر للويندوز](https://github.com/Mahmoudamier/rasd/releases/latest/download/Rasd.exe)
 - **[LinkToClip](https://github.com/Mahmoudamier/LinkToClip)** — تنزيل الوسائط من يوتيوب وفيسبوك وإنستغرام وتيك توك وX (أندرويد + ويندوز + ماك + لينكس).
 - **[MediaFlow](https://github.com/Mahmoudamier/MediaFlow)** — منزّل فيديو وصوت وقوائم تشغيل بواجهة عربية RTL مع `yt-dlp` و`FFmpeg` مضمّنين، من المجلد مباشرة على ويندوز.
