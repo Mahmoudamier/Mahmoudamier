@@ -40,7 +40,7 @@
       <h3>📱 <a href="https://github.com/Mahmoudamier/Ranna-Automatic-Calling">رَنّة — Ranna</a></h3>
       تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا بالتتابع.<br/>
       مجموعتا <b>رنين قصير</b> (3–4 رنّات) و<b>رنين كامل</b>، تحكم في مكبر الصوت، وإنهاء فوري عند الرد، إعادة محاولة ذكية، واستيراد مجموعات جهات الاتصال.<br/><br/>
-      <a href="https://github.com/Mahmoudamier/Ranna-Automatic-Calling/releases/latest/download/Ranna-v1.2.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.2.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Ranna APK" /></a>
+      <a href="https://github.com/Mahmoudamier/Ranna-Automatic-Calling/releases/latest/download/Ranna-v1.3.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.3.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Ranna APK" /></a>
       <a href="https://github.com/Mahmoudamier/Ranna-Automatic-Calling"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Ranna repository" /></a>
     </td>
     <td width="50%" valign="top">
