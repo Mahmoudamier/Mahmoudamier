@@ -12,9 +12,11 @@
   <img src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%AC-Egypt%20%C2%B7%20UTC%2B2-14B8A6?style=flat-square" alt="مصر" />
 </div>
 
-- 🎨 خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكني مهتم جدًا بالـ **Vibe Coding**.
-- 🛠️ ببني حلول لأي مشكلة بتقابلني في شغلي أو حياتي اليومية، وبحب أشاركها مع الناس عشان توفّر عليهم وقت ومجهود.
-- 🌍 أغلب مشاريعي أدوات عربية للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية ومواقيت الصلاة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
+🎨 خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكني مهتم جدًا بالـ **Vibe Coding**.
+
+🛠️ ببني حلول لأي مشكلة بتقابلني في شغلي أو حياتي اليومية، وبحب أشاركها مع الناس عشان توفّر عليهم وقت ومجهود.
+
+🌍 أغلب مشاريعي أدوات عربية للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية ومواقيت الصلاة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
 
 <div align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -42,7 +44,7 @@
       <a href="https://github.com/Mahmoudamier/Ranna-Automatic-Calling"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Ranna repository" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🕌 <a href="https://github.com/Mahmoudamier/mihrab">مِحراب — Mihrab</a></h3>
+      <h3><img src="assets/logos/mihrab.png" width="26" alt="" /> <a href="https://github.com/Mahmoudamier/mihrab">مِحراب — Mihrab</a></h3>
       تطبيق ويندوز عربي لمواقيت الصلاة والتقويم الهجري والأذكار والمسبحة، يعمل دون اتصال بالإنترنت.<br/>
       تصميم هادئ وروحاني يخلي الصلاة والذكر في متناول اليد على سطح المكتب طوال اليوم.<br/><br/>
       <a href="https://github.com/Mahmoudamier/mihrab/releases/latest/download/MIHRAB-Setup.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Mihrab for Windows" /></a>
@@ -51,13 +53,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📺 <a href="https://github.com/Mahmoudamier/rasd">رَصْد — Rasd</a></h3>
+      <h3><img src="assets/logos/rasd.png" width="26" alt="" /> <a href="https://github.com/Mahmoudamier/rasd">رَصْد — Rasd</a></h3>
       متابعة قنوات يوتيوب على سطح المكتب بواجهة عربية كاملة: صور قنوات حقيقية، بحث وفلترة، وضع ليلي، وتحديث صامت في الخلفية دون مقاطعة شغلك.<br/><br/>
       <a href="https://github.com/Mahmoudamier/rasd/releases/latest/download/Rasd.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Rasd for Windows" /></a>
       <a href="https://github.com/Mahmoudamier/rasd"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Rasd repository" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔗 <a href="https://github.com/Mahmoudamier/LinkToClip">LinkToClip</a></h3>
+      <h3><img src="assets/logos/linktoclip.png" width="26" alt="" /> <a href="https://github.com/Mahmoudamier/LinkToClip">LinkToClip</a></h3>
       تطبيق عربي لتنزيل الوسائط من يوتيوب وفيسبوك وإنستغرام وتيك توك وإكس — على أندرويد وويندوز وماك ولينكس. كل الملفات في Releases.<br/><br/>
       <a href="https://github.com/Mahmoudamier/LinkToClip/releases/latest/download/LinkToClip.apk"><img src="https://img.shields.io/badge/-Download%20Android-25A244?style=flat-square&logo=android&logoColor=white" alt="Download LinkToClip for Android" /></a>
       <a href="https://github.com/Mahmoudamier/LinkToClip"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="LinkToClip repository" /></a>
@@ -65,20 +67,33 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/Mahmoudamier/MediaFlow">MediaFlow — ميديا فلو</a></h3>
+      <h3><img src="assets/logos/mediaflow.png" width="26" alt="" /> <a href="https://github.com/Mahmoudamier/MediaFlow">MediaFlow — ميديا فلو</a></h3>
       منزّل فيديو وصوت وقوائم تشغيل بواجهة عربية RTL، مع <code>yt-dlp</code> و<code>FFmpeg</code> مضمّنين. يعمل من المجلد مباشرة على ويندوز 10/11 بدون تثبيت.<br/><br/>
       <a href="https://github.com/Mahmoudamier/MediaFlow/releases/latest/download/MediaFlow-Portable.zip"><img src="https://img.shields.io/badge/-Portable%20ZIP-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download MediaFlow portable ZIP" /></a>
       <a href="https://github.com/Mahmoudamier/MediaFlow"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="MediaFlow repository" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>✍️ <a href="https://github.com/Mahmoudamier/Kateb">كاتِب — Kateb</a></h3>
+      <h3><img src="assets/logos/kateb.png" width="26" alt="" /> <a href="https://github.com/Mahmoudamier/Kateb">كاتِب — Kateb</a></h3>
       أداة ويندوز تكتب نصًا عربيًا واضحًا وجميلًا في منتصف الصورة بخط عربي واضح، بواجهة عربية، وتدعم 10 صور دفعة واحدة. بدون تثبيت أو إنترنت. (C#)<br/><br/>
       <a href="https://github.com/Mahmoudamier/Kateb"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Kateb repository" /></a>
     </td>
   </tr>
 </table>
 
-### 🧰 وأدوات تانية
+<div align="center">
+  <p>📸 <b>لقطات من تطبيق مِحراب</b> — شوف شكل الواجهة بنفسك</p>
+</div>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="https://github.com/Mahmoudamier/mihrab"><img src="assets/mihrab/home.jpg" width="100%" alt="الشاشة الرئيسية لتطبيق مِحراب" /></a><br/><sub>الرئيسية</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/Mahmoudamier/mihrab"><img src="assets/mihrab/prayer.jpg" width="100%" alt="مواقيت الصلاة في تطبيق مِحراب" /></a><br/><sub>مواقيت الصلاة</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/Mahmoudamier/mihrab"><img src="assets/mihrab/azkar.jpg" width="100%" alt="الأذكار في تطبيق مِحراب" /></a><br/><sub>الأذكار</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/Mahmoudamier/mihrab"><img src="assets/mihrab/hijri.jpg" width="100%" alt="التقويم الهجري في تطبيق مِحراب" /></a><br/><sub>التقويم الهجري</sub></td>
+  </tr>
+</table>
+
+## ✦ وأدوات تانية
 
 <table>
   <tr>
