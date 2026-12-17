@@ -1,13 +1,20 @@
 <p align="center"><img src="assets/banner.gif" width="100%" alt="غلاف البروفايل" /></p>
 
 <div align="center">
+  <h1>محمود أمير</h1>
+  <p><strong>Mahmoud Amier</strong> — مصمم UI/UX من مصر، ببني أدوات عربية للويندوز والأندرويد</p>
+</div>
+
+<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&color=14B8A6&center=true&vCenter=true&width=720&height=30&lines=UI%2FUX+Designer+from+Egypt;Vibe+Coding+Arabic+tools+people+actually+use;Arabic+RTL+interfaces%2C+built+with+care" alt="typing" />
   <br/>
   <img src="https://komarev.com/ghpvc/?username=Mahmoudamier&label=Profile+views&color=0EA5E9&style=flat-square" alt="عدد زوار البروفايل" />
   <img src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%AC-Egypt%20%C2%B7%20UTC%2B2-14B8A6?style=flat-square" alt="مصر" />
 </div>
 
-> خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكني مهتم جدًا بالـ **Vibe Coding**: ببني حلول لأي مشكلة بتقابلني في شغلي أو حياتي اليومية، وبحب أشارك الأدوات دي مع الناس عشان توفّر عليهم وقت ومجهود. أغلب مشاريعي أدوات عربية بسيطة للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية، ومواقيت الصلاة، والعبادة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
+- 🎨 خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكني مهتم جدًا بالـ **Vibe Coding**.
+- 🛠️ ببني حلول لأي مشكلة بتقابلني في شغلي أو حياتي اليومية، وبحب أشاركها مع الناس عشان توفّر عليهم وقت ومجهود.
+- 🌍 أغلب مشاريعي أدوات عربية للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية ومواقيت الصلاة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
 
 <div align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -73,11 +80,26 @@
 
 ### 🧰 وأدوات تانية
 
-- 🎙️ **[رَكّب rakkeb](https://github.com/Mahmoudamier/rakkeb)** — حوّل صورة + تسجيل صوتي إلى فيديو MP4 جاهز للنشر، مع اختيار الجودة.
-- 🎵 **[SoundCloud Downloader](https://github.com/Mahmoudamier/soundcloud-downloader)** — تحويل روابط SoundCloud إلى MP3 بأفضل جودة تلقائيًا، مع دعم القوائم والروابط المتعددة.
-- 🖼️ **[نقش naqsh-desktop](https://github.com/Mahmoudamier/naqsh-desktop)** — كتابة النصوص العربية على الصور من سطح المكتب (Python + CustomTkinter).
-- 🧹 **[منظف تعليقات فيسبوك](https://github.com/Mahmoudamier/fb-comment-cleaner)** و**[حذف منشورات فيسبوك القديمة](https://github.com/Mahmoudamier/fb-bulk-delete)** — إضافتا متصفح تعملان محليًا على جهازك دون إرسال أي بيانات.
-- وباقي مشاريعي العامة في **[صفحة الريبوّات](https://github.com/Mahmoudamier?tab=repositories)**.
+<table>
+  <tr>
+    <td width="35%">🎙️ <a href="https://github.com/Mahmoudamier/rakkeb"><b>رَكّب rakkeb</b></a></td>
+    <td>تحويل صورة وتسجيل صوتي إلى فيديو MP4 جاهز للنشر، مع اختيار الجودة.</td>
+  </tr>
+  <tr>
+    <td width="35%">🎵 <a href="https://github.com/Mahmoudamier/soundcloud-downloader"><b>SoundCloud Downloader</b></a></td>
+    <td>تحويل روابط SoundCloud إلى MP3 بأفضل جودة تلقائيًا، مع دعم القوائم والروابط المتعددة.</td>
+  </tr>
+  <tr>
+    <td width="35%">🖼️ <a href="https://github.com/Mahmoudamier/naqsh-desktop"><b>نقش naqsh-desktop</b></a></td>
+    <td>كتابة النصوص العربية على الصور من سطح المكتب (Python + CustomTkinter).</td>
+  </tr>
+  <tr>
+    <td width="35%">🧹 <a href="https://github.com/Mahmoudamier/fb-comment-cleaner"><b>منظف تعليقات فيسبوك</b></a> · <a href="https://github.com/Mahmoudamier/fb-bulk-delete"><b>حذف منشورات فيسبوك</b></a></td>
+    <td>إضافتا متصفح تعملان محليًا على جهازك دون إرسال أي بيانات.</td>
+  </tr>
+</table>
+
+<p align="center">وباقي مشاريعي العامة في <a href="https://github.com/Mahmoudamier?tab=repositories"><b>صفحة الريبوّات</b></a>.</p>
 
 ## ✦ تواصل معي
 
