@@ -10,7 +10,17 @@
 > خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكني مهتم جدًا بالـ **Vibe Coding**: ببني حلول لأي مشكلة بتقابلني في شغلي أو حياتي اليومية، وبحب أشارك الأدوات دي مع الناس عشان توفّر عليهم وقت ومجهود. أغلب مشاريعي أدوات عربية بسيطة للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية، ومواقيت الصلاة، والعبادة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,android,python,csharp,js,html,css,git,github,vscode&perline=10" alt="تقنياتي" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android-073042?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <br/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </div>
 
 ## ✦ أبرز مشاريعي
