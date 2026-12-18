@@ -81,7 +81,7 @@
   <tr>
     <td colspan="2" width="100%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Muntaqa"><img src="assets/logos/muntaqa.png" width="24" alt="" /> مُنتقى — Muntaqa</a></h3>
-      مكتبة فيديوهات قصيرة خاصة على هاتفك تعمل دون اتصال نهائيًا: حوّل فيديوهاتك المخزّنة إلى خلاصة مشاهدة عمودية ممتعة — من غير حساب ولا إنترنت ولا إعلانات ولا خوارزمية، مع عشوائية ذكية بلا تكرار، ومكتبة ومفضلة، وحدّ يومي اختياري. خصوصية كاملة: التطبيق للقراءة فقط ولا يلمس فيديوهاتك أبدًا.<br/><br/>
+      مكتبة فيديوهات قصيرة خاصة على هاتفك تعمل دون اتصال نهائيًا: حوّل فيديوهاتك المخزّنة إلى خلاصة مشاهدة عمودية ممتعة — من غير حساب ولا إنترنت ولا إعلانات ولا خوارزمية، مع عشوائية ذكية بلا تكرار، ومكتبة ومفضلة، وحدّ يومي اختياري. خصوصية كاملة: التطبيق للقراءة فقط ولا يلمس فيديوهاتك أبدًا. وعملته أصلًا لأن كان عندي مقاطع مفيدة كتير على موبايلي واكتشفت إني مش بسمعها كلها — فمُنتقى بيمرّرهم عليّا واحد ورا التاني لحد ما أسمعهم كلهم.<br/><br/>
       <a href="https://github.com/Mahmoudamier/Muntaqa/releases/latest/download/Muntaqa-1.0.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.0.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Muntaqa APK" /></a>
       <a href="https://github.com/Mahmoudamier/Muntaqa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Muntaqa repository" /></a>
     </td>
