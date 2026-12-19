@@ -86,6 +86,14 @@
       <a href="https://github.com/Mahmoudamier/Muntaqa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Muntaqa repository" /></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/Mudhakker"><img src="assets/logos/mudhakker.png" width="24" alt="" /> مُذَكِّر — Mudhakker</a></h3>
+      رفيق هادئ لتذكيرك بذكر الله على سطح مكتب Windows: إشعارات أذكار عائمة أنيقة لا تسرق تركيزك، ومكتبة ٤٨ ذكرًا موثّق المصادر، وويدجت شخصية عائمة — يعمل دون اتصال بالكامل وبياناتك محليًا على جهازك بس.<br/><br/>
+      <a href="https://github.com/Mahmoudamier/Mudhakker/releases/latest/download/Mudhakker-Setup-1.0.0.exe"><img src="https://img.shields.io/badge/-Download%20Setup%20v1.0.0-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Mudhakker Setup" /></a>
+      <a href="https://github.com/Mahmoudamier/Mudhakker"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Mudhakker repository" /></a>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
