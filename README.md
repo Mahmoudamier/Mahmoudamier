@@ -39,8 +39,8 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"><img src="assets/logos/iqaz.png" width="24" alt="" /> إيقاظ — Iqaz</a></h3>
       تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا بالتتابع (كان اسمه «رَنّة»).<br/>
-      مجموعتا <b>رنين قصير</b> (3–4 رنّات) و<b>رنين كامل</b>، وجدولة اتصالات مؤجلة، وتحكم في مكبر الصوت، وإنهاء فوري عند الرد، واستيراد مجموعات جهات الاتصال.<br/><br/>
-      <a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling/releases/latest/download/Iqaz-v1.5.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.5.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Iqaz APK" /></a>
+      مجموعتا <b>رنين قصير</b> (3–4 رنّات) و<b>رنين كامل</b>، وجدولة اتصالات فردية ويومية متكررة، وتحكم في مكبر الصوت، وإنهاء فوري عند الرد، واستيراد مجموعات جهات الاتصال.<br/><br/>
+      <a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling/releases/latest/download/Iqaz-v1.6.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.6.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Iqaz APK" /></a>
       <a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Iqaz repository" /></a>
     </td>
     <td width="50%" valign="top">
