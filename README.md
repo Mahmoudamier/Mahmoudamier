@@ -55,7 +55,7 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/rasd"><img src="assets/logos/rasd.png" width="24" alt="" /> رَصْد — Rasd</a></h3>
       متابعة قنوات يوتيوب على سطح المكتب: خلاصة موحّدة للفيديوهات الجديدة مع إشعارات ويندوز، وتنزيل الفيديوهات بالصوت، بواجهة عربية كاملة (RTL) وثيمات فاتح/داكن — دون حساب أو مفتاح API.<br/><br/>
-      <a href="https://github.com/Mahmoudamier/rasd/releases/latest/download/Rasd.Setup.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Rasd for Windows" /></a>
+      <a href="https://github.com/Mahmoudamier/rasd/releases/latest/download/Rasd.Setup.exe"><img src="https://img.shields.io/badge/-Download%20Setup%20v1.3.0-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Rasd Setup v1.3.0" /></a>
       <a href="https://github.com/Mahmoudamier/rasd"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Rasd repository" /></a>
     </td>
     <td width="50%" valign="top">
