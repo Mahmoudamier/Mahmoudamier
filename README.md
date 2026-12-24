@@ -125,6 +125,10 @@
     <td width="35%"><img src="assets/logos/fbcomment.png" width="22" alt="" /> <a href="https://github.com/Mahmoudamier/fb-comment-cleaner"><b>منظف تعليقات فيسبوك</b></a> · <a href="https://github.com/Mahmoudamier/fb-bulk-delete"><b>حذف منشورات فيسبوك</b></a></td>
     <td>إضافتا متصفح تعملان محليًا على جهازك دون إرسال أي بيانات.</td>
   </tr>
+  <tr>
+    <td width="35%">💬 <a href="https://github.com/Mahmoudamier/fb-comment-manager"><b>مدير تعليقات فيسبوك</b></a></td>
+    <td>إكستنشن كروم (Manifest V3) بيضبط من يمكنه التعليق على كل منشورات صفحتك تلقائيًا مع التحقق من كل نتيجة، وحدّ يومي آمن — دون أي اتصال بالإنترنت من الإكستنشن نفسه.<br/><a href="https://github.com/Mahmoudamier/fb-comment-manager/releases/latest/download/fb-comment-manager-v2.1.zip"><img src="https://img.shields.io/badge/-Download%20ZIP%20v2.1.0-25A244?style=flat-square&logo=googlechrome&logoColor=white" alt="Download Facebook Comment Manager ZIP" /></a></td>
+  </tr>
 </table>
 
 <p align="center">وباقي مشاريعي العامة في <a href="https://github.com/Mahmoudamier?tab=repositories"><b>صفحة الريبوّات</b></a>.</p>
