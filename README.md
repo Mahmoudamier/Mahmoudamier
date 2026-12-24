@@ -106,19 +106,6 @@
   </tr>
 </table>
 
-<div align="center">
-  <p>📸 <b>لقطات من تطبيق مِحراب</b> — شوف شكل الواجهة بنفسك</p>
-</div>
-
-<table>
-  <tr>
-    <td align="center" width="25%"><a href="assets/mihrab/home.jpg"><img src="assets/mihrab/home.jpg" width="100%" alt="الشاشة الرئيسية لتطبيق مِحراب" /></a><br/><sub>الرئيسية</sub></td>
-    <td align="center" width="25%"><a href="assets/mihrab/prayer.jpg"><img src="assets/mihrab/prayer.jpg" width="100%" alt="مواقيت الصلاة في تطبيق مِحراب" /></a><br/><sub>مواقيت الصلاة</sub></td>
-    <td align="center" width="25%"><a href="assets/mihrab/azkar.jpg"><img src="assets/mihrab/azkar.jpg" width="100%" alt="الأذكار في تطبيق مِحراب" /></a><br/><sub>الأذكار</sub></td>
-    <td align="center" width="25%"><a href="assets/mihrab/hijri.jpg"><img src="assets/mihrab/hijri.jpg" width="100%" alt="التقويم الهجري في تطبيق مِحراب" /></a><br/><sub>التقويم الهجري</sub></td>
-  </tr>
-</table>
-
 ## ✦ وأدوات تانية
 
 <table>
