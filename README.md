@@ -94,6 +94,16 @@
       <a href="https://github.com/Mahmoudamier/Mudhakker"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Mudhakker repository" /></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/fahrasa"><img src="assets/logos/fahrasa.png" width="24" alt="" /> فهرسة — Fahrasa</a></h3>
+      حوّل قائمة تشغيل يوتيوب أو منشورات قنوات تيليجرام (متتالية من … إلى … أو مختارة يدويًا) إلى قائمة مرقّمة، رابط كل درس داخل عنوانه، جاهزة للنسخ واللصق في تيليجرام. أداة ويندوز محمولة بدون تثبيت (وأيضًا على ماك).<br/><br/>
+      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Fahrasa for Windows" /></a>
+      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa-macOS-AppleSilicon.zip"><img src="https://img.shields.io/badge/macOS%20Apple%20Silicon-0EA5E9?style=flat-square&logo=apple&logoColor=white" alt="Download Fahrasa macOS Apple Silicon" /></a>
+      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa-macOS-Intel.zip"><img src="https://img.shields.io/badge/macOS%20Intel-0EA5E9?style=flat-square&logo=apple&logoColor=white" alt="Download Fahrasa macOS Intel" /></a>
+      <a href="https://github.com/Mahmoudamier/fahrasa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Fahrasa repository" /></a>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
