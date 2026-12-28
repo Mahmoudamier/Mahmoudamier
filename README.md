@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.png" width="100%" alt="غلاف البروفايل" /></p>
 
 <div align="center">
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/name-dark.png"><img src="assets/headings/name-light.png" width="257" alt="محمود أمير" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/name-darkv2.png"><img src="assets/headings/name-lightv2.png" width="257" alt="محمود أمير" /></picture></p>
   <p><strong>Mahmoud Amier</strong> — مصمم UI/UX من مصر، ببني أدوات عربية للويندوز والأندرويد</p>
   <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&color=14B8A6&center=true&vCenter=true&width=720&height=30&lines=UI%2FUX+Designer+from+Egypt;Vibe+Coding+Arabic+tools+people+actually+use;Arabic+RTL+interfaces%2C+built+with+care" alt="typing" /></p>
 </div>
@@ -15,7 +15,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ornament-dark.png"><img src="assets/ornament-light.png" width="100%" alt="" /></picture></p>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/about-dark.png"><img src="assets/headings/about-light.png" width="185" alt="✦ نبذة عني" /></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/about-darkv2.png"><img src="assets/headings/about-lightv2.png" width="185" alt="✦ نبذة عني" /></picture></p>
 
 🎨 خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكني مهتم جدًا بالـ **Vibe Coding**.
 
@@ -23,7 +23,7 @@
 
 🌍 أغلب مشاريعي أدوات عربية للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية ومواقيت الصلاة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/featured-dark.png"><img src="assets/headings/featured-light.png" width="255" alt="✦ أبرز مشاريعي" /></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/featured-darkv2.png"><img src="assets/headings/featured-lightv2.png" width="255" alt="✦ أبرز مشاريعي" /></picture></p>
 
 <p align="right">أدوات أبنيها وأستخدمها بنفسي — أغلبها بالعربي، لويندوز وأندرويد، وتشتغل من غير إنترنت.</p>
 
@@ -96,13 +96,13 @@
   </tr>
 </table>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/tech-dark.png"><img src="assets/headings/tech-light.png" width="309" alt="✦ الأدوات والتقنيات" /></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/tech-darkv2.png"><img src="assets/headings/tech-lightv2.png" width="309" alt="✦ الأدوات والتقنيات" /></picture></p>
 
 <p align="right"><b>التطوير:</b> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/badge/Android-073042?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></p>
 <p align="right"><b>الويب:</b> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /></p>
 <p align="right"><b>أدواتي اليومية:</b> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" /></p>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/other-dark.png"><img src="assets/headings/other-light.png" width="235" alt="✦ وأدوات تانية" /></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/other-darkv2.png"><img src="assets/headings/other-lightv2.png" width="235" alt="✦ وأدوات تانية" /></picture></p>
 
 <table>
   <tr>
@@ -135,7 +135,7 @@
   </tr>
 </table>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/stats-dark.png"><img src="assets/headings/stats-light.png" width="327" alt="✦ إحصائيات جيت هب" /></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/stats-darkv2.png"><img src="assets/headings/stats-lightv2.png" width="327" alt="✦ إحصائيات جيت هب" /></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Mahmoudamier&hide_border=true&background=00000000&border=30363D&currStreakLabel=2DD4BF&currStreakNum=E6EDF3&sideStreakLabel=8B949E&sideStreakNum=E6EDF3&dates=8B949E&fire=2DD4BF"><img src="https://streak-stats.demolab.com?user=Mahmoudamier&hide_border=true&background=00000000&border=D0D7DE&currStreakLabel=0F766E&currStreakNum=24292F&sideStreakLabel=57606A&sideStreakNum=24292F&dates=57606A&fire=0F766E" width="480" alt="GitHub contribution streak" /></picture></p>
 
