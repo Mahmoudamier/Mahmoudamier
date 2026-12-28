@@ -104,6 +104,14 @@
       <a href="https://github.com/Mahmoudamier/fahrasa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Fahrasa repository" /></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/dhikr"><img src="assets/logos/dhikr.png" width="24" alt="" /> ذِكْر — Dhikr</a></h3>
+      مسبحة إلكترونية عربية أنيقة تعمل دون إنترنت: عدّ باللمس مع اهتزاز وصوت، وأهداف وسجل جلسات، وأذكار الصباح والمساء (١٢ ذكرًا لكل ورد) بمعانيها وفضلها، وبطاقة إنجاز للمشاركة، و٦ ثيمات، وودجات متزامنة، وتحديث تلقائي من GitHub.<br/><br/>
+      <a href="https://github.com/Mahmoudamier/dhikr/releases/latest/download/Dhikr-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.1.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Dhikr APK" /></a>
+      <a href="https://github.com/Mahmoudamier/dhikr"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Dhikr repository" /></a>
+    </td>
+  </tr>
 </table>
 
 ## ✦ وأدوات تانية
