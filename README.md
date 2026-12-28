@@ -41,26 +41,28 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/fahrasa"><img src="assets/logos/fahrasa.png" width="24" alt="" /> فهرسة — Fahrasa</a></h3>
+      حوّل قائمة تشغيل يوتيوب أو منشورات قنوات تيليجرام (متتالية من … إلى … أو مختارة يدويًا) إلى قائمة مرقّمة، رابط كل درس داخل عنوانه، جاهزة للنسخ واللصق في تيليجرام. أداة ويندوز محمولة بدون تثبيت (وأيضًا على ماك).<br/><br/>
+      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Fahrasa for Windows" /></a>
+      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa-macOS-AppleSilicon.zip"><img src="https://img.shields.io/badge/macOS%20Apple%20Silicon-0EA5E9?style=flat-square&logo=apple&logoColor=white" alt="Download Fahrasa macOS Apple Silicon" /></a>
+      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa-macOS-Intel.zip"><img src="https://img.shields.io/badge/macOS%20Intel-0EA5E9?style=flat-square&logo=apple&logoColor=white" alt="Download Fahrasa macOS Intel" /></a>
+      <a href="https://github.com/Mahmoudamier/fahrasa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Fahrasa repository" /></a>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"><img src="assets/logos/iqaz.png" width="24" alt="" /> إيقاظ — Iqaz</a></h3>
       تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا بالتتابع (كان اسمه «رَنّة»).<br/>
       مجموعتا <b>رنين قصير</b> (3–4 رنّات) و<b>رنين كامل</b>، وجدولة اتصالات فردية ويومية متكررة، وتحكم في مكبر الصوت، وإنهاء فوري عند الرد، واستيراد مجموعات جهات الاتصال.<br/><br/>
       <a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling/releases/latest/download/Iqaz-v1.6.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.6.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Iqaz APK" /></a>
       <a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Iqaz repository" /></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/mihrab"><img src="assets/logos/mihrab.png" width="24" alt="" /> مِحراب — Mihrab</a></h3>
       تطبيق ويندوز عربي لمواقيت الصلاة والتقويم الهجري والأذكار والمسبحة، يعمل دون اتصال بالإنترنت.<br/>
       تصميم هادئ وروحاني يخلي الصلاة والذكر في متناول اليد على سطح المكتب طوال اليوم.<br/><br/>
       <a href="https://github.com/Mahmoudamier/mihrab/releases/latest/download/MIHRAB-Setup.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Mihrab for Windows" /></a>
       <a href="https://github.com/Mahmoudamier/mihrab"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Mihrab repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mahmoudamier/dhikr"><img src="assets/logos/dhikr.png" width="24" alt="" /> ذِكْر — Dhikr</a></h3>
-      مسبحة إلكترونية عربية أنيقة تعمل دون إنترنت: عدّ باللمس مع اهتزاز وصوت، وأهداف وسجل جلسات، وأذكار الصباح والمساء (١٢ ذكرًا لكل ورد) بمعانيها وفضلها، وبطاقة إنجاز للمشاركة، و٦ ثيمات، وودجات متزامنة، وتحديث تلقائي من GitHub.<br/><br/>
-      <a href="https://github.com/Mahmoudamier/dhikr/releases/latest/download/Dhikr-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.1.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Dhikr APK" /></a>
-      <a href="https://github.com/Mahmoudamier/dhikr"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Dhikr repository" /></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Mudhakker"><img src="assets/logos/mudhakker.png" width="24" alt="" /> مُذَكِّر — Mudhakker</a></h3>
@@ -71,42 +73,34 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/dhikr"><img src="assets/logos/dhikr.png" width="24" alt="" /> ذِكْر — Dhikr</a></h3>
+      مسبحة إلكترونية عربية أنيقة تعمل دون إنترنت: عدّ باللمس مع اهتزاز وصوت، وأهداف وسجل جلسات، وأذكار الصباح والمساء (١٢ ذكرًا لكل ورد) بمعانيها وفضلها، وبطاقة إنجاز للمشاركة، و٦ ثيمات، وودجات متزامنة، وتحديث تلقائي من GitHub.<br/><br/>
+      <a href="https://github.com/Mahmoudamier/dhikr/releases/latest/download/Dhikr-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.1.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Dhikr APK" /></a>
+      <a href="https://github.com/Mahmoudamier/dhikr"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Dhikr repository" /></a>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/rasd"><img src="assets/logos/rasd-new.png" width="24" alt="" /> رَصْد — Rasd</a></h3>
       متابعة قنوات يوتيوب على سطح المكتب: خلاصة موحّدة للفيديوهات الجديدة مع إشعارات ويندوز، وتنزيل الفيديوهات بالصوت، بواجهة عربية كاملة (RTL) وثيمات فاتح/داكن — دون حساب أو مفتاح API.<br/><br/>
       <a href="https://github.com/Mahmoudamier/rasd/releases/latest/download/Rasd.Setup.exe"><img src="https://img.shields.io/badge/-Download%20Setup%20v1.3.0-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Rasd Setup v1.3.0" /></a>
       <a href="https://github.com/Mahmoudamier/rasd"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Rasd repository" /></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/LinkToClip"><img src="assets/logos/linktoclip.png" width="24" alt="" /> LinkToClip</a></h3>
       تطبيق عربي لتنزيل الوسائط من يوتيوب وفيسبوك وإنستغرام وتيك توك وإكس — على أندرويد وويندوز وماك ولينكس. كل الملفات في Releases.<br/><br/>
       <a href="https://github.com/Mahmoudamier/LinkToClip/releases/latest/download/LinkToClip.apk"><img src="https://img.shields.io/badge/-Download%20Android-25A244?style=flat-square&logo=android&logoColor=white" alt="Download LinkToClip for Android" /></a>
       <a href="https://github.com/Mahmoudamier/LinkToClip"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="LinkToClip repository" /></a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mahmoudamier/MediaFlow"><img src="assets/logos/mediaflow.png" width="24" alt="" /> MediaFlow — ميديا فلو</a></h3>
-      منزّل فيديو وصوت وقوائم تشغيل بواجهة عربية RTL، مع <code>yt-dlp</code> و<code>FFmpeg</code> مضمّنين. يعمل من المجلد مباشرة على ويندوز 10/11 بدون تثبيت.<br/><br/>
-      <a href="https://github.com/Mahmoudamier/MediaFlow/releases/latest/download/MediaFlow-Portable.zip"><img src="https://img.shields.io/badge/-Portable%20ZIP-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download MediaFlow portable ZIP" /></a>
-      <a href="https://github.com/Mahmoudamier/MediaFlow"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="MediaFlow repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mahmoudamier/fahrasa"><img src="assets/logos/fahrasa.png" width="24" alt="" /> فهرسة — Fahrasa</a></h3>
-      حوّل قائمة تشغيل يوتيوب أو منشورات قنوات تيليجرام (متتالية من … إلى … أو مختارة يدويًا) إلى قائمة مرقّمة، رابط كل درس داخل عنوانه، جاهزة للنسخ واللصق في تيليجرام. أداة ويندوز محمولة بدون تثبيت (وأيضًا على ماك).<br/><br/>
-      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Fahrasa for Windows" /></a>
-      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa-macOS-AppleSilicon.zip"><img src="https://img.shields.io/badge/macOS%20Apple%20Silicon-0EA5E9?style=flat-square&logo=apple&logoColor=white" alt="Download Fahrasa macOS Apple Silicon" /></a>
-      <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa-macOS-Intel.zip"><img src="https://img.shields.io/badge/macOS%20Intel-0EA5E9?style=flat-square&logo=apple&logoColor=white" alt="Download Fahrasa macOS Intel" /></a>
-      <a href="https://github.com/Mahmoudamier/fahrasa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Fahrasa repository" /></a>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Muntaqa"><img src="assets/logos/muntaqa.png" width="24" alt="" /> مُنتقى — Muntaqa</a></h3>
       مكتبة فيديوهات قصيرة خاصة على هاتفك تعمل دون اتصال نهائيًا: حوّل فيديوهاتك المخزّنة إلى خلاصة مشاهدة عمودية ممتعة — من غير حساب ولا إنترنت ولا إعلانات ولا خوارزمية، مع عشوائية ذكية بلا تكرار، ومكتبة ومفضلة، وحدّ يومي اختياري. خصوصية كاملة: التطبيق للقراءة فقط ولا يلمس فيديوهاتك أبدًا.<br/><br/>
       <a href="https://github.com/Mahmoudamier/Muntaqa/releases/latest/download/Muntaqa-1.0.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.0.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Muntaqa APK" /></a>
       <a href="https://github.com/Mahmoudamier/Muntaqa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Muntaqa repository" /></a>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Kateb"><img src="assets/logos/kateb.png" width="24" alt="" /> كاتِب — Kateb</a></h3>
       أداة ويندوز تكتب نصًا عربيًا واضحًا وجميلًا في منتصف الصورة بخط عربي واضح، بواجهة عربية، وتدعم 10 صور دفعة واحدة. بدون تثبيت أو إنترنت. (C#)<br/><br/>
       <a href="https://github.com/Mahmoudamier/Kateb"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Kateb repository" /></a>
@@ -117,6 +111,10 @@
 ## ✦ وأدوات تانية
 
 <table>
+  <tr>
+    <td width="35%"><img src="assets/logos/mediaflow.png" width="22" alt="" /> <a href="https://github.com/Mahmoudamier/MediaFlow"><b>MediaFlow — ميديا فلو</b></a></td>
+    <td>منزّل فيديو وصوت وقوائم تشغيل بواجهة عربية RTL، مع <code>yt-dlp</code> و<code>FFmpeg</code> مضمّنين. يعمل من المجلد مباشرة على ويندوز 10/11 بدون تثبيت.<br/><a href="https://github.com/Mahmoudamier/MediaFlow/releases/latest/download/MediaFlow-Portable.zip"><img src="https://img.shields.io/badge/-Portable%20ZIP-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download MediaFlow portable ZIP" /></a> <a href="https://github.com/Mahmoudamier/MediaFlow"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="MediaFlow repository" /></a></td>
+  </tr>
   <tr>
     <td width="35%">🎙️ <a href="https://github.com/Mahmoudamier/rakkeb"><b>رَكّب rakkeb</b></a></td>
     <td>تحويل صورة وتسجيل صوتي إلى فيديو MP4 جاهز للنشر، مع اختيار الجودة.<br/><a href="https://github.com/Mahmoudamier/rakkeb/releases/latest/download/Rakkeb-v2.0.zip"><img src="https://img.shields.io/badge/-Download%20ZIP-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Rakkeb ZIP" /></a></td>
