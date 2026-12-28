@@ -21,13 +21,7 @@
 
 🌍 أغلب مشاريعي أدوات عربية للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية ومواقيت الصلاة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/tech-darkv2.png"><img src="assets/headings/tech-lightv2.png" width="309" alt="✦ الأدوات والتقنيات" /></picture></p>
-
-<p align="right"><b>التطوير:</b> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/badge/Android-073042?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></p>
-<p align="right"><b>الويب:</b> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /></p>
-<p align="right"><b>أدواتي اليومية:</b> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" /></p>
-
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/featured-darkv2.png"><img src="assets/headings/featured-lightv2.png" width="255" alt="✦ أبرز مشاريعي" /></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/featured-darkv3.png"><img src="assets/headings/featured-lightv3.png" width="257" alt="✦ أبرز المشاريع" /></picture></p>
 
 <p align="right">أدوات أبنيها وأستخدمها بنفسي — أغلبها بالعربي، لويندوز وأندرويد، وتشتغل من غير إنترنت.</p>
 
@@ -109,7 +103,7 @@
   </tr>
 </table>
 
-<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/other-darkv2.png"><img src="assets/headings/other-lightv2.png" width="235" alt="✦ وأدوات تانية" /></picture></p>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/other-darkv3.png"><img src="assets/headings/other-lightv3.png" width="223" alt="✦ أدوات أخرى" /></picture></p>
 
 <table>
   <tr>
