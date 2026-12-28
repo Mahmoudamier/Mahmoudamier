@@ -12,11 +12,15 @@
   <img src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%AC-Egypt%20%C2%B7%20UTC%2B2-14B8A6?style=flat-square" alt="مصر" />
 </div>
 
+## ✦ نبذة عني
+
 🎨 خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكني مهتم جدًا بالـ **Vibe Coding**.
 
 🛠️ ببني حلول لأي مشكلة بتقابلني في شغلي أو حياتي اليومية، وبحب أشاركها مع الناس عشان توفّر عليهم وقت ومجهود.
 
 🌍 أغلب مشاريعي أدوات عربية للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية ومواقيت الصلاة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
+
+## ✦ الأدوات والتقنيات
 
 <div align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -53,6 +57,20 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/dhikr"><img src="assets/logos/dhikr.png" width="24" alt="" /> ذِكْر — Dhikr</a></h3>
+      مسبحة إلكترونية عربية أنيقة تعمل دون إنترنت: عدّ باللمس مع اهتزاز وصوت، وأهداف وسجل جلسات، وأذكار الصباح والمساء (١٢ ذكرًا لكل ورد) بمعانيها وفضلها، وبطاقة إنجاز للمشاركة، و٦ ثيمات، وودجات متزامنة، وتحديث تلقائي من GitHub.<br/><br/>
+      <a href="https://github.com/Mahmoudamier/dhikr/releases/latest/download/Dhikr-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.1.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Dhikr APK" /></a>
+      <a href="https://github.com/Mahmoudamier/dhikr"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Dhikr repository" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/Mudhakker"><img src="assets/logos/mudhakker.png" width="24" alt="" /> مُذَكِّر — Mudhakker</a></h3>
+      رفيق هادئ لتذكيرك بذكر الله على سطح مكتب Windows: إشعارات أذكار عائمة أنيقة لا تسرق تركيزك، ومكتبة ٤٨ ذكرًا موثّق المصادر، وويدجت شخصية عائمة — يعمل دون اتصال بالكامل وبياناتك محليًا على جهازك بس.<br/><br/>
+      <a href="https://github.com/Mahmoudamier/Mudhakker/releases/latest/download/Mudhakker-Setup-1.0.0.exe"><img src="https://img.shields.io/badge/-Download%20Setup%20v1.0.0-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Mudhakker Setup" /></a>
+      <a href="https://github.com/Mahmoudamier/Mudhakker"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Mudhakker repository" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/rasd"><img src="assets/logos/rasd-new.png" width="24" alt="" /> رَصْد — Rasd</a></h3>
       متابعة قنوات يوتيوب على سطح المكتب: خلاصة موحّدة للفيديوهات الجديدة مع إشعارات ويندوز، وتنزيل الفيديوهات بالصوت، بواجهة عربية كاملة (RTL) وثيمات فاتح/داكن — دون حساب أو مفتاح API.<br/><br/>
       <a href="https://github.com/Mahmoudamier/rasd/releases/latest/download/Rasd.Setup.exe"><img src="https://img.shields.io/badge/-Download%20Setup%20v1.3.0-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Rasd Setup v1.3.0" /></a>
@@ -73,29 +91,6 @@
       <a href="https://github.com/Mahmoudamier/MediaFlow"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="MediaFlow repository" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Mahmoudamier/Kateb"><img src="assets/logos/kateb.png" width="24" alt="" /> كاتِب — Kateb</a></h3>
-      أداة ويندوز تكتب نصًا عربيًا واضحًا وجميلًا في منتصف الصورة بخط عربي واضح، بواجهة عربية، وتدعم 10 صور دفعة واحدة. بدون تثبيت أو إنترنت. (C#)<br/><br/>
-      <a href="https://github.com/Mahmoudamier/Kateb"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Kateb repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="100%" valign="top">
-      <h3><a href="https://github.com/Mahmoudamier/Muntaqa"><img src="assets/logos/muntaqa.png" width="24" alt="" /> مُنتقى — Muntaqa</a></h3>
-      مكتبة فيديوهات قصيرة خاصة على هاتفك تعمل دون اتصال نهائيًا: حوّل فيديوهاتك المخزّنة إلى خلاصة مشاهدة عمودية ممتعة — من غير حساب ولا إنترنت ولا إعلانات ولا خوارزمية، مع عشوائية ذكية بلا تكرار، ومكتبة ومفضلة، وحدّ يومي اختياري. خصوصية كاملة: التطبيق للقراءة فقط ولا يلمس فيديوهاتك أبدًا. وعملته أصلًا لأن كان عندي مقاطع مفيدة كتير على موبايلي واكتشفت إني مش بسمعها كلها — فمُنتقى بيمرّرهم عليّا واحد ورا التاني لحد ما أسمعهم كلهم.<br/><br/>
-      <a href="https://github.com/Mahmoudamier/Muntaqa/releases/latest/download/Muntaqa-1.0.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.0.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Muntaqa APK" /></a>
-      <a href="https://github.com/Mahmoudamier/Muntaqa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Muntaqa repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="100%" valign="top">
-      <h3><a href="https://github.com/Mahmoudamier/Mudhakker"><img src="assets/logos/mudhakker.png" width="24" alt="" /> مُذَكِّر — Mudhakker</a></h3>
-      رفيق هادئ لتذكيرك بذكر الله على سطح مكتب Windows: إشعارات أذكار عائمة أنيقة لا تسرق تركيزك، ومكتبة ٤٨ ذكرًا موثّق المصادر، وويدجت شخصية عائمة — يعمل دون اتصال بالكامل وبياناتك محليًا على جهازك بس.<br/><br/>
-      <a href="https://github.com/Mahmoudamier/Mudhakker/releases/latest/download/Mudhakker-Setup-1.0.0.exe"><img src="https://img.shields.io/badge/-Download%20Setup%20v1.0.0-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Mudhakker Setup" /></a>
-      <a href="https://github.com/Mahmoudamier/Mudhakker"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Mudhakker repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="100%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/fahrasa"><img src="assets/logos/fahrasa.png" width="24" alt="" /> فهرسة — Fahrasa</a></h3>
       حوّل قائمة تشغيل يوتيوب أو منشورات قنوات تيليجرام (متتالية من … إلى … أو مختارة يدويًا) إلى قائمة مرقّمة، رابط كل درس داخل عنوانه، جاهزة للنسخ واللصق في تيليجرام. أداة ويندوز محمولة بدون تثبيت (وأيضًا على ماك).<br/><br/>
       <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Fahrasa for Windows" /></a>
@@ -105,11 +100,16 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" valign="top">
-      <h3><a href="https://github.com/Mahmoudamier/dhikr"><img src="assets/logos/dhikr.png" width="24" alt="" /> ذِكْر — Dhikr</a></h3>
-      مسبحة إلكترونية عربية أنيقة تعمل دون إنترنت: عدّ باللمس مع اهتزاز وصوت، وأهداف وسجل جلسات، وأذكار الصباح والمساء (١٢ ذكرًا لكل ورد) بمعانيها وفضلها، وبطاقة إنجاز للمشاركة، و٦ ثيمات، وودجات متزامنة، وتحديث تلقائي من GitHub.<br/><br/>
-      <a href="https://github.com/Mahmoudamier/dhikr/releases/latest/download/Dhikr-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.1.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Dhikr APK" /></a>
-      <a href="https://github.com/Mahmoudamier/dhikr"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Dhikr repository" /></a>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/Muntaqa"><img src="assets/logos/muntaqa.png" width="24" alt="" /> مُنتقى — Muntaqa</a></h3>
+      مكتبة فيديوهات قصيرة خاصة على هاتفك تعمل دون اتصال نهائيًا: حوّل فيديوهاتك المخزّنة إلى خلاصة مشاهدة عمودية ممتعة — من غير حساب ولا إنترنت ولا إعلانات ولا خوارزمية، مع عشوائية ذكية بلا تكرار، ومكتبة ومفضلة، وحدّ يومي اختياري. خصوصية كاملة: التطبيق للقراءة فقط ولا يلمس فيديوهاتك أبدًا.<br/><br/>
+      <a href="https://github.com/Mahmoudamier/Muntaqa/releases/latest/download/Muntaqa-1.0.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.0.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Muntaqa APK" /></a>
+      <a href="https://github.com/Mahmoudamier/Muntaqa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Muntaqa repository" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Mahmoudamier/Kateb"><img src="assets/logos/kateb.png" width="24" alt="" /> كاتِب — Kateb</a></h3>
+      أداة ويندوز تكتب نصًا عربيًا واضحًا وجميلًا في منتصف الصورة بخط عربي واضح، بواجهة عربية، وتدعم 10 صور دفعة واحدة. بدون تثبيت أو إنترنت. (C#)<br/><br/>
+      <a href="https://github.com/Mahmoudamier/Kateb"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Kateb repository" /></a>
     </td>
   </tr>
 </table>
@@ -130,12 +130,16 @@
     <td>كتابة النصوص العربية على الصور من سطح المكتب (Python + CustomTkinter).</td>
   </tr>
   <tr>
-    <td width="35%"><img src="assets/logos/fbcomment.png" width="22" alt="" /> <a href="https://github.com/Mahmoudamier/fb-comment-cleaner"><b>منظف تعليقات فيسبوك</b></a> · <a href="https://github.com/Mahmoudamier/fb-bulk-delete"><b>حذف منشورات فيسبوك</b></a></td>
-    <td>إضافتا متصفح تعملان محليًا على جهازك دون إرسال أي بيانات.</td>
-  </tr>
-  <tr>
     <td width="35%">💬 <a href="https://github.com/Mahmoudamier/fb-comment-manager"><b>مدير تعليقات فيسبوك</b></a></td>
     <td>إكستنشن كروم (Manifest V3) بيضبط من يمكنه التعليق على كل منشورات صفحتك تلقائيًا مع التحقق من كل نتيجة، وحدّ يومي آمن — دون أي اتصال بالإنترنت من الإكستنشن نفسه.<br/><a href="https://github.com/Mahmoudamier/fb-comment-manager/releases/latest/download/fb-comment-manager-v2.1.zip"><img src="https://img.shields.io/badge/-Download%20ZIP%20v2.1.0-25A244?style=flat-square&logo=googlechrome&logoColor=white" alt="Download Facebook Comment Manager ZIP" /></a></td>
+  </tr>
+  <tr>
+    <td width="35%"><img src="assets/logos/fbcomment.png" width="22" alt="" /> <a href="https://github.com/Mahmoudamier/fb-comment-cleaner"><b>منظف تعليقات فيسبوك</b></a></td>
+    <td>إضافة متصفح تنظّف تعليقات فيسبوك محليًا على جهازك، دون إرسال أي بيانات.</td>
+  </tr>
+  <tr>
+    <td width="35%">🗑️ <a href="https://github.com/Mahmoudamier/fb-bulk-delete"><b>حذف منشورات فيسبوك</b></a></td>
+    <td>إضافة متصفح تحذف منشورات فيسبوك دفعة واحدة، وتعمل محليًا على جهازك دون إرسال أي بيانات.</td>
   </tr>
 </table>
 
