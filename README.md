@@ -2,8 +2,8 @@
 
 <div align="center">
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/name-darkv2.png"><img src="assets/headings/name-lightv2.png" width="257" alt="محمود أمير" /></picture></p>
-  <p><strong>Mahmoud Amier</strong> — مصمم UI/UX من مصر، ببني أدوات عربية للويندوز والأندرويد</p>
-  <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&color=14B8A6&center=true&vCenter=true&width=720&height=30&lines=UI%2FUX+Designer+from+Egypt;Vibe+Coding+Arabic+tools+people+actually+use;Arabic+RTL+interfaces%2C+built+with+care" alt="typing" /></p>
+  <p><strong>Mahmoud Amier</strong> — مصمم UI/UX، ببني أدوات عربية للويندوز والأندرويد</p>
+  <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&color=14B8A6&center=true&vCenter=true&width=720&height=30&lines=UI%2FUX+Designer;Vibe+Coding+Arabic+tools+people+actually+use;Arabic+RTL+interfaces%2C+built+with+care" alt="typing" /></p>
 </div>
 
 <div align="center">
