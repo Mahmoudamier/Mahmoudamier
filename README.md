@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.gif" width="100%" alt="غلاف البروفايل" /></p>
 
 <div align="center">
-  <h1>محمود أمير</h1>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/name-dark.png"><img src="assets/headings/name-light.png" width="263" alt="محمود أمير" /></picture></p>
   <p><strong>Mahmoud Amier</strong> — مصمم UI/UX من مصر، ببني أدوات عربية للويندوز والأندرويد</p>
 </div>
 
@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%AC-Egypt%20%C2%B7%20UTC%2B2-14B8A6?style=flat-square" alt="مصر" />
 </div>
 
-## ✦ نبذة عني
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/about-dark.png"><img src="assets/headings/about-light.png" width="188" alt="✦ نبذة عني" /></picture></p>
 
 🎨 خلفيتي الأساسية **UI/UX** — مش مبرمج بالمعنى التقليدي، لكني مهتم جدًا بالـ **Vibe Coding**.
 
@@ -20,7 +20,7 @@
 
 🌍 أغلب مشاريعي أدوات عربية للويندوز والأندرويد — من أدوات صنّاع المحتوى والسوشيال ميديا إلى تنظيم الاتصالات اليومية ومواقيت الصلاة — بواجهات عربية مريحة (RTL) فعلًا، مش مجرد ترجمة.
 
-## ✦ الأدوات والتقنيات
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/tech-dark.png"><img src="assets/headings/tech-light.png" width="312" alt="✦ الأدوات والتقنيات" /></picture></p>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </div>
 
-## ✦ أبرز مشاريعي
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/featured-dark.png"><img src="assets/headings/featured-light.png" width="253" alt="✦ أبرز مشاريعي" /></picture></p>
 
 <table>
   <tr>
@@ -108,7 +108,7 @@
   </tr>
 </table>
 
-## ✦ وأدوات تانية
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/other-dark.png"><img src="assets/headings/other-light.png" width="240" alt="✦ وأدوات تانية" /></picture></p>
 
 <table>
   <tr>
@@ -143,7 +143,7 @@
 
 <p align="center">وباقي مشاريعي العامة في <a href="https://github.com/Mahmoudamier?tab=repositories"><b>صفحة الريبوّات</b></a>.</p>
 
-## ✦ تواصل معي
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/contact-dark.png"><img src="assets/headings/contact-light.png" width="236" alt="✦ تواصل معي" /></picture></p>
 
 <div align="center">
   <a href="https://t.me/mahmoudamier"><img src="https://img.shields.io/badge/Telegram-@mahmoudamier-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="تيليجرام" /></a>
