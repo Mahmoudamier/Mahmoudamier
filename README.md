@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.gif" width="100%" alt="غلاف البروفايل" /></p>
+<p align="center"><img src="assets/banner.png" width="100%" alt="غلاف البروفايل" /></p>
 
 <div align="center">
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/name-dark.png"><img src="assets/headings/name-light.png" width="263" alt="محمود أمير" /></picture></p>
@@ -23,17 +23,17 @@
 <p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/tech-dark.png"><img src="assets/headings/tech-light.png" width="312" alt="✦ الأدوات والتقنيات" /></picture></p>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Android-073042?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android-073042?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <br/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </div>
 
 <p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/featured-dark.png"><img src="assets/headings/featured-light.png" width="253" alt="✦ أبرز مشاريعي" /></picture></p>
@@ -42,7 +42,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/fahrasa"><img src="assets/logos/fahrasa.png" width="24" alt="" /> فهرسة — Fahrasa</a></h3>
-      حوّل قائمة تشغيل يوتيوب أو منشورات قنوات تيليجرام (متتالية من … إلى … أو مختارة يدويًا) إلى قائمة مرقّمة، رابط كل درس داخل عنوانه، جاهزة للنسخ واللصق في تيليجرام. أداة ويندوز محمولة بدون تثبيت (وأيضًا على ماك).<br/><br/>
+      حوّل قائمة تشغيل يوتيوب أو منشورات تيليجرام إلى قائمة مرقّمة جاهزة للنسخ في تيليجرام، رابط كل درس داخل عنوانه. أداة ويندوز محمولة (وأيضًا على ماك).<br/><br/>
       <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa.exe"><img src="https://img.shields.io/badge/-Download%20for%20Windows-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Fahrasa for Windows" /></a>
       <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa-macOS-AppleSilicon.zip"><img src="https://img.shields.io/badge/macOS%20Apple%20Silicon-0EA5E9?style=flat-square&logo=apple&logoColor=white" alt="Download Fahrasa macOS Apple Silicon" /></a>
       <a href="https://github.com/Mahmoudamier/fahrasa/releases/latest/download/Fahrasa-macOS-Intel.zip"><img src="https://img.shields.io/badge/macOS%20Intel-0EA5E9?style=flat-square&logo=apple&logoColor=white" alt="Download Fahrasa macOS Intel" /></a>
@@ -50,8 +50,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"><img src="assets/logos/iqaz.png" width="24" alt="" /> إيقاظ — Iqaz</a></h3>
-      تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا بالتتابع (كان اسمه «رَنّة»).<br/>
-      مجموعتا <b>رنين قصير</b> (3–4 رنّات) و<b>رنين كامل</b>، وجدولة اتصالات فردية ويومية متكررة، وتحكم في مكبر الصوت، وإنهاء فوري عند الرد، واستيراد مجموعات جهات الاتصال.<br/><br/>
+      تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا بالتتابع (كان اسمه «رَنّة»)، مع رنين قصير وكامل، وجدولة فردية ويومية، وإنهاء فوري عند الرد.<br/><br/>
       <a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling/releases/latest/download/Iqaz-v1.6.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.6.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Iqaz APK" /></a>
       <a href="https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Iqaz repository" /></a>
     </td>
@@ -66,7 +65,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Mudhakker"><img src="assets/logos/mudhakker.png" width="24" alt="" /> مُذَكِّر — Mudhakker</a></h3>
-      رفيق هادئ لتذكيرك بذكر الله على سطح مكتب Windows: إشعارات أذكار عائمة أنيقة لا تسرق تركيزك، ومكتبة ٤٨ ذكرًا موثّق المصادر، وويدجت شخصية عائمة — يعمل دون اتصال بالكامل وبياناتك محليًا على جهازك بس.<br/><br/>
+      رفيق هادئ لتذكيرك بذكر الله على سطح مكتب Windows: إشعارات أذكار عائمة، ومكتبة ٤٨ ذكرًا موثّق المصادر، وويدجت شخصية — دون اتصال، وبياناتك على جهازك فقط.<br/><br/>
       <a href="https://github.com/Mahmoudamier/Mudhakker/releases/latest/download/Mudhakker-Setup-1.0.0.exe"><img src="https://img.shields.io/badge/-Download%20Setup%20v1.0.0-25A244?style=flat-square&logo=windows&logoColor=white" alt="Download Mudhakker Setup" /></a>
       <a href="https://github.com/Mahmoudamier/Mudhakker"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Mudhakker repository" /></a>
     </td>
@@ -74,7 +73,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/dhikr"><img src="assets/logos/dhikr.png" width="24" alt="" /> ذِكْر — Dhikr</a></h3>
-      مسبحة إلكترونية عربية أنيقة تعمل دون إنترنت: عدّ باللمس مع اهتزاز وصوت، وأهداف وسجل جلسات، وأذكار الصباح والمساء (١٢ ذكرًا لكل ورد) بمعانيها وفضلها، وبطاقة إنجاز للمشاركة، و٦ ثيمات، وودجات متزامنة، وتحديث تلقائي من GitHub.<br/><br/>
+      مسبحة إلكترونية عربية تعمل دون إنترنت: عدّ باللمس مع اهتزاز وصوت، وأذكار الصباح والمساء كاملة بمعانيها، وبطاقة إنجاز للمشاركة، و٦ ثيمات، وودجات متزامنة.<br/><br/>
       <a href="https://github.com/Mahmoudamier/dhikr/releases/latest/download/Dhikr-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.1.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Dhikr APK" /></a>
       <a href="https://github.com/Mahmoudamier/dhikr"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Dhikr repository" /></a>
     </td>
@@ -94,7 +93,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Mahmoudamier/Muntaqa"><img src="assets/logos/muntaqa.png" width="24" alt="" /> مُنتقى — Muntaqa</a></h3>
-      مكتبة فيديوهات قصيرة خاصة على هاتفك تعمل دون اتصال نهائيًا: حوّل فيديوهاتك المخزّنة إلى خلاصة مشاهدة عمودية ممتعة — من غير حساب ولا إنترنت ولا إعلانات ولا خوارزمية، مع عشوائية ذكية بلا تكرار، ومكتبة ومفضلة، وحدّ يومي اختياري. خصوصية كاملة: التطبيق للقراءة فقط ولا يلمس فيديوهاتك أبدًا.<br/><br/>
+      مكتبة فيديوهات قصيرة خاصة على هاتفك، تعمل دون اتصال نهائيًا: حوّل فيديوهاتك المخزّنة إلى خلاصة مشاهدة عمودية ممتعة، بلا حساب ولا إعلانات ولا خوارزمية. خصوصية كاملة: التطبيق للقراءة فقط.<br/><br/>
       <a href="https://github.com/Mahmoudamier/Muntaqa/releases/latest/download/Muntaqa-1.0.0-release.apk"><img src="https://img.shields.io/badge/-Download%20APK%20v1.0.0-25A244?style=flat-square&logo=android&logoColor=white" alt="Download Muntaqa APK" /></a>
       <a href="https://github.com/Mahmoudamier/Muntaqa"><img src="https://img.shields.io/badge/Repository-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Muntaqa repository" /></a>
     </td>
@@ -146,8 +145,8 @@
 <p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/contact-dark.png"><img src="assets/headings/contact-light.png" width="236" alt="✦ تواصل معي" /></picture></p>
 
 <div align="center">
-  <a href="https://t.me/mahmoudamier"><img src="https://img.shields.io/badge/Telegram-@mahmoudamier-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="تيليجرام" /></a>
-  <a href="https://github.com/Mahmoudamier"><img src="https://img.shields.io/badge/GitHub-@Mahmoudamier-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://t.me/mahmoudamier"><img src="https://img.shields.io/badge/Telegram-@mahmoudamier-229ED9?style=flat-square&logo=telegram&logoColor=white" alt="تيليجرام" /></a>
+  <a href="https://github.com/Mahmoudamier"><img src="https://img.shields.io/badge/GitHub-@Mahmoudamier-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt="" /></p>
